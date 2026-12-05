@@ -1,0 +1,17 @@
+# Dataset
+/competition/train/
+/competition/val/
+/competition/test/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Temporary files
+*.log
