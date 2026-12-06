@@ -23,7 +23,7 @@ ROOT = Path(
 PREPARED = ROOT / "prepared"
 
 MODEL_PATH = (
-    PREPARED / "models" / "catboost_embeddings.cbm"
+    PREPARED / "models" / "catboost_embeddings_50k.cbm"
 )
 
 OUTPUT_PATH = PREPARED / "submission.parquet"
